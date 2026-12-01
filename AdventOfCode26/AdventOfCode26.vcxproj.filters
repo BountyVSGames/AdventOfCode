@@ -13,5 +13,28 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="Source Files\Days">
+      <UniqueIdentifier>{08f3f62e-4804-4270-a759-b4d9a9181fa7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Days">
+      <UniqueIdentifier>{9388642d-c360-40e4-b006-0ff1d19071e8}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Assignment.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Days\Source\DayOne.cpp">
+      <Filter>Source Files\Days</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Assignment.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Days\Header\DayOne.h">
+      <Filter>Header Files\Days</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>

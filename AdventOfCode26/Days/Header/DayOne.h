@@ -1,4 +1,5 @@
 #pragma once
+#include <map>
 #include "../../Assignment.h"
 
 class DayOne : public Assignment
@@ -12,4 +13,9 @@ public:
     void RunAssignment();
     void RunBonusAssignment();
 private:
+    void SortId(std::map<int, int>& input);
+    void SortPair(std::vector<std::pair<int, int>>& input);
+
+    std::map<int, int> idCount;
+    std::vector<std::pair<int, int>> pairIdCount;
 };
