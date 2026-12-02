@@ -12,7 +12,7 @@ https://adventofcode.com/2020/ <br>
 https://adventofcode.com/2023/ <br>
 https://adventofcode.com/2024/ <br>
 https://adventofcode.com/2025/ <br>
-https://adventofcode.com/2025/
+https://adventofcode.com/2026/
 
 # Current Star Count:
 
