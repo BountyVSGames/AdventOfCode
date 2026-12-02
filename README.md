@@ -11,6 +11,7 @@ The puzzle inputs are not included in this repo, as requested by the creator htt
 https://adventofcode.com/2020/ <br>
 https://adventofcode.com/2023/ <br>
 https://adventofcode.com/2024/ <br>
+https://adventofcode.com/2025/ <br>
 https://adventofcode.com/2025/
 
 # Current Star Count:
