@@ -4,6 +4,7 @@
 
 #pragma region Days
 #include "Days/Header/DayOne.h"
+#include "Days/Header/DayTwo.h"
 #pragma endregion
 
 using namespace std::chrono;
@@ -14,6 +15,7 @@ std::vector<Assignment*> AllAssignments;
 int main()
 {
     AllAssignments.push_back(new DayOne(FileParser("Input\\DayOne.txt")));
+    AllAssignments.push_back(new DayTwo(FileParser("Input\\DayTwo.txt")));
 
     steady_clock::time_point start;
     steady_clock::time_point finish;
