@@ -12,9 +12,11 @@ public:
     void RunAssignment();
     void RunBonusAssignment();
 private:
-    void CalculateTravelDistance(int& distance, int it, int lastPointIdx = 0, int waypointMarkerIt = 0);
+    void CalculateTravelDistance(const std::string& input, int& distance, size_t it = 0, size_t lastPointIdx = 0, size_t waypointMarkerIt = 0);
+    std::string SortWaypointMarkers(const std::string& input);
 
     std::string pattern;
+    std::string sortPattern;
     std::string waypointMarkers;
 };
 
