@@ -18,7 +18,6 @@ void DayTwo::RunAssignment()
 
 	std::cout << "The robot has traveled a total distance of " << distance << std::endl;
 }
-
 void DayTwo::RunBonusAssignment()
 {
 	int distance = 0;

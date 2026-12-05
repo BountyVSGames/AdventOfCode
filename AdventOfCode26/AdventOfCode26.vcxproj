@@ -124,12 +124,14 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="Assignment.cpp" />
+    <ClCompile Include="Days\Source\DayFive.cpp" />
     <ClCompile Include="Days\Source\DayOne.cpp" />
     <ClCompile Include="Days\Source\DayTwo.cpp" />
     <ClCompile Include="main.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Assignment.h" />
+    <ClInclude Include="Days\Header\DayFive.h" />
     <ClInclude Include="Days\Header\DayOne.h" />
     <ClInclude Include="Days\Header\DayTwo.h" />
   </ItemGroup>
