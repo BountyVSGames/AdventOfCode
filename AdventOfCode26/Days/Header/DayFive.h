@@ -6,7 +6,7 @@ class DayFive : public Assignment
 public:
 	DayFive(std::vector<std::string> parsedFile);
 
-    std::string GetAssignmentName() { return "Day Two"; };
+    std::string GetAssignmentName() { return "Day Five"; };
 
     void Initialize();
     void RunAssignment();
