@@ -49,7 +49,7 @@ void DaySix::RunAssignment()
 	{
 		if (it->second.size() == 2)
 		{
-			CreateConnectionMap(it->first);
+			//CreateConnectionMap(it->first);
 			break;
 		}
 	}
@@ -74,6 +74,5 @@ void DaySix::AddIdToConnectionMap(int id, std::vector<int> connectingIds)
 }
 void DaySix::CreateConnectionMap(int cornerId, std::vector<int> neighbours)
 {
-	auto corner = connectionMap[cornerId];//connectionMap.find(cornerId);
-	std::cout << corner[0];
+	
 }

@@ -127,6 +127,7 @@
     <ClCompile Include="Days\Source\DayFive.cpp" />
     <ClCompile Include="Days\Source\DayOne.cpp" />
     <ClCompile Include="Days\Source\DaySix.cpp" />
+    <ClCompile Include="Days\Source\DayThree.cpp" />
     <ClCompile Include="Days\Source\DayTwo.cpp" />
     <ClCompile Include="main.cpp" />
   </ItemGroup>
@@ -135,6 +136,7 @@
     <ClInclude Include="Days\Header\DayFive.h" />
     <ClInclude Include="Days\Header\DayOne.h" />
     <ClInclude Include="Days\Header\DaySix.h" />
+    <ClInclude Include="Days\Header\DayThree.h" />
     <ClInclude Include="Days\Header\DayTwo.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

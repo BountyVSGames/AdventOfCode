@@ -5,6 +5,7 @@
 #pragma region Days
 #include "Days/Header/DayOne.h"
 #include "Days/Header/DayTwo.h"
+#include "Days/Header/DayThree.h"
 #include "Days/Header/DayFive.h"
 #include "Days/Header/DaySix.h"
 #pragma endregion
@@ -18,8 +19,9 @@ int main()
 {
     AllAssignments.push_back(new DayOne(FileParser("Input\\DayOne.txt")));
     AllAssignments.push_back(new DayTwo(FileParser("Input\\DayTwo.txt")));
-    AllAssignments.push_back(new DayFive(FileParser("Input\\DayFive.txt")));
-    AllAssignments.push_back(new DaySix(FileParser("Input\\DaySix.txt")));
+    AllAssignments.push_back(new DayThree(FileParser("Input\\DayThree.txt")));
+    //AllAssignments.push_back(new DayFive(FileParser("Input\\DayFive.txt")));
+    //AllAssignments.push_back(new DaySix(FileParser("Input\\DaySix.txt")));
 
     steady_clock::time_point start;
     steady_clock::time_point finish;
